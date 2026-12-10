@@ -1,0 +1,6 @@
+{
+  "name": "JACKET MASTERS — Minimalist Puffer & Outerwear Store",
+  "description": "Interactive color-morphing minimalist clothing storefront featuring animated puffer jacket showcase, full catalog, and shopping cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
